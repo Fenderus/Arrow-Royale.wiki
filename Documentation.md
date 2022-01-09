@@ -20,13 +20,13 @@ And if you are done, you could use the command /arrowroyale startgame to start t
 Here is a List of commands for setup:
 
 /arrowroyale editaxe give
-                ~           ~    mode randomspawn
-                ~           ~    mode spawnpoint
+    ~           ~    mode randomspawn
+    ~           ~    mode spawnpoint
 
 /arrowroyale mode active
-                ~           ~  end
-                ~           ~  lobby
-                ~           ~  start
+   ~           ~  end
+   ~           ~  lobby
+   ~           ~  start
 
 /arrowroyale startgame
 
