@@ -17,20 +17,6 @@ And if you are done, you could use the command /arrowroyale startgame to start t
 
 ![](https://i.imgur.com/uSUBqRg.png)
 
-Here is a List of commands for setup:
-
-/arrowroyale editaxe give
-    ~           ~    mode randomspawn
-    ~           ~    mode spawnpoint
-
-/arrowroyale mode active
-   ~           ~  end
-   ~           ~  lobby
-   ~           ~  start
-
-/arrowroyale startgame
-
-
 (If you have the "arrowroyale.admin.debug" permission)
 /arrowroyale debug givemepoints <number>
 
