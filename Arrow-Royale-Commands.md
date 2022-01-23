@@ -7,11 +7,11 @@ Main: /arrowroyale
 
 Category 1: Lobby Management. This is how you can manage one lobby.
 
-Main: /arrowroyale world <lobby_name>
+Main: /arrowroyale lobby <lobby_name>
 
-a. /arrowroyale world <lobby_name> mode <game_mode>
+a. /arrowroyale lobby <lobby_name> mode <game_mode>
 - This command sets the game mode of the lobby. The Game Modes are explained Later.
-b. /arrowroyale world <lobby_name> startgame
+b. /arrowroyale lobby <lobby_name> startgame
 - This command starts the game in the normal way. Use this as the Default start Command!
 
 Category 2: Edit Axe, The Axe for Editing the Area of an Arrow Royale Lobby.
