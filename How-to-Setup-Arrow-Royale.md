@@ -13,7 +13,7 @@ Next, In the Game, use the command /arrowroyale editaxe give to give yourself th
 
 Then right click and left click on positions for random spawning. The square you'll set with the Edit Axe will be the maximum area where Players will randomly spawn.
 
-And if you are done, you could use the command /arrowroyale startgame to start the game.
+And if you are done, you could use the command /arrowroyale lobby startgame to start the game.
 
 ![](https://i.imgur.com/uSUBqRg.png)
 
