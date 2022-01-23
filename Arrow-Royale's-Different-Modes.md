@@ -4,7 +4,7 @@ Here are all the Different Modes of Arrow Royale:
 
 Category 1: Game Modes(<game_mode>). Modes to set for the lobby
 
-Command Used: /arrowroyale world <lobby_name> mode <game_mode>
+Command Used: /arrowroyale lobby <lobby_name> mode <game_mode>
 
 1. ACTIVE
 - This is the Main Game. Play as you will.
